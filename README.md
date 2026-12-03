@@ -8,17 +8,21 @@ I write user guides, administrator documentation, and knowledge base content tha
 
 ## Start Here
 
-- **Want the polished version?** Read the writing samples on my [portfolio site](https://mackmike.github.io/technical-writing-portfolio-site/).
-- **Want to see the source?** This profile links to the Markdown, DITA, and OpenAPI files behind those samples, and to the docs-as-code setup that builds and checks them.
+- **Want the polished version?** Read the writing samples on my portfolio site: **[portfolio.macmike.net](https://portfolio.macmike.net)**
+- **Want to see the source?** Every sample lives in one repository, **[michael-scarborough-technical-writing-portfolio](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)**, with the Markdown, DITA, and OpenAPI files and the docs-as-code setup that builds and checks them.
 
-## Source Files
+## Writing Samples
 
-- [Managed Mac Onboarding Guide](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/Managed-Mac-Onboarding-Guide): end-user quick-start guide with setup and troubleshooting flowcharts (Markdown and Mermaid)
-- [Troubleshooting Compliance Failures on Jamf-Managed Macs](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/Jamf-Managed-Mac-Compliance-Troubleshooting): knowledge base article organized by symptom
-- [Troubleshooting VPN Certificate Issues on Managed macOS Devices](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/VPN-Certificate-Managed-Mac-Troubleshooting/README.md): step-by-step remediation with escalation criteria
-- [DITA Sample: Managed Mac Onboarding](https://github.com/MackMike/technical-writing-portfolio-site/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding): the onboarding guide as DITA topics and a map, with a build script that publishes it to HTML5
-- [Apache OpenOffice Technical Editing Sample](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/Apache-OpenOffice-Technical-Editing/README.md): before-and-after editing work
-- [Reading List API Documentation](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/Reading-List-API-Documentation): developer documentation for a fictional REST API (OpenAPI 3.1)
+| Sample | Type | Source | Site |
+| --- | --- | --- | --- |
+| Troubleshooting Compliance Failures on Jamf-Managed Macs | Internal KB article, organized by symptom | [Markdown](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/jamf-managed-mac-compliance-troubleshooting-article.md) | [Read](https://portfolio.macmike.net/projects/jamf-managed-mac-compliance-troubleshooting-article/) |
+| Apache OpenOffice Technical Editing | Before-and-after edits to published user guides | [Markdown](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/openoffice-technical-editing.md) | [Read](https://portfolio.macmike.net/projects/openoffice-technical-editing/) |
+| Getting Started with Your Managed Mac | End-user quick-start guide with a setup flowchart | [Markdown](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/managed-mac-onboarding-guide.md) | [Read](https://portfolio.macmike.net/projects/managed-mac-onboarding-guide/) |
+| Managed Mac Onboarding in DITA | The onboarding guide as DITA topics and a map, published to HTML5 | [DITA source](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding) | [Read](https://portfolio.macmike.net/projects/dita-managed-mac-onboarding/) |
+| Migrate User Administrative Tool | Admin guide, interface text, and code comments for my own AppleScript tool | [Markdown](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/migrate-user-administrative-tool.md) | [Read](https://portfolio.macmike.net/projects/migrate-user-administrative-tool/) |
+| Troubleshooting VPN Certificate Issues on Managed macOS Devices | Internal KB article with escalation criteria | [Markdown](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/vpn-certificate-troubleshooting-managed-macos.md) | [Read](https://portfolio.macmike.net/projects/vpn-certificate-troubleshooting-managed-macos/) |
+| Reading List API Documentation | Developer docs for a fictional REST API (OpenAPI 3.1) | [Markdown and OpenAPI](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/docs/projects/reading-list-api) | [Read](https://portfolio.macmike.net/projects/reading-list-api/) |
+| Atari Home Computer User Guide | A rewrite of a guide I wrote before studying technical writing | [Markdown](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/atari-user-guide.md) | [Read](https://portfolio.macmike.net/projects/atari-user-guide/) |
 
 ## How the Portfolio Is Built
 
@@ -26,12 +30,12 @@ I write user guides, administrator documentation, and knowledge base content tha
 - Prose checked with Vale and the Google developer documentation style guide, run automatically by a GitHub Action
 - DITA sample built with the DITA Open Toolkit
 
-The [portfolio site repository](https://github.com/MackMike/technical-writing-portfolio-site) has the configuration and build scripts.
+The [repository README](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio#readme) explains the layout, configuration, and build scripts.
 
 ## Experience Highlights
 
-- Volunteer Technical Editor for Apache OpenOffice, editing the Calc, Draw, Impress, and Math user guides. Acknowledged by name in the published guides.
-- Contributor to the Center for Internet Security (CIS) macOS Benchmarks.
+- Volunteer Technical Editor for Apache OpenOffice, editing the Calc, Math, Draw, and Impress user guides. Acknowledged by name in the published guides.
+- Named contributor to the Center for Internet Security (CIS) macOS 26 Tahoe Benchmark, and a continuing contributor to later editions.
 - Wrote the getting-started guide used by every user issued a new MacBook at BlackRock, and documented a self-service workflow that reduced Help Desk calls.
 
 ## Skills and Tools
@@ -42,6 +46,7 @@ The [portfolio site repository](https://github.com/MackMike/technical-writing-po
 
 ## Connect
 
-- [Portfolio site](https://mackmike.github.io/technical-writing-portfolio-site/)
-- [Resume](https://mackmike.github.io/technical-writing-portfolio-site/resume/)
+- [Portfolio site](https://portfolio.macmike.net)
+- [Resume](https://portfolio.macmike.net/resume/)
 - [LinkedIn](https://www.linkedin.com/in/miscarborough/)
+- Email: [michael@macmike.net](mailto:michael@macmike.net)
