@@ -32,6 +32,11 @@ I write user guides, administrator documentation, and knowledge base content tha
 
 The [repository README](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio#readme) explains the layout, configuration, and build scripts.
 
+## What I'm Learning
+
+- **DITA maps, reuse, and conditional processing.** My [DITA sample](https://portfolio.macmike.net/projects/dita-managed-mac-onboarding/) uses core topic types and one map. I'm now learning content reuse and conditional processing, which it doesn't cover yet.
+- **API documentation.** The [Reading List API](https://portfolio.macmike.net/projects/reading-list-api-project/) was my first API documentation project. I'm continuing to learn OpenAPI-based documentation and testing examples against a mock server.
+
 ## Experience Highlights
 
 - Volunteer Technical Editor for Apache OpenOffice, editing the Calc, Math, Draw, and Impress user guides. Acknowledged by name in the published guides.
